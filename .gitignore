@@ -1,0 +1,22 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Temporary research outputs
+*.tmp
+*.log
+metadata.json
+paper_metadata.json
+
+# Large local PDFs are intentionally not committed by default.
+# Keep the public repo link-based unless a private archive is explicitly needed.
+pdfs/
+*.pdf
